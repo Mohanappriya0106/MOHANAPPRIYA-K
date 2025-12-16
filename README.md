@@ -10,11 +10,17 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-[![Profile Views](https://komarev.com/ghpvc/?username=Mohanappriya0106&label=Profile%20views&color=0e75b6&style=for-the-badge)](https://github.com/Navaneetha-Krishnan-MV)
-
-<a href="https://github.com/Mohanappriya0106" target="_blank"><img align="right" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="Mohanappriya | GitHub" /></a>
-<a href="https://www.linkedin.com/in/mohanappriya/" target="_blank"><img align="right" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:mohanappriyakarunakaran@gmail.com" target="_blank"><img align="right" src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=Gmail&logoColor=#d16c06" alt="Mohanappriya | Gmail" /></a>
+<p align="center">
+  <a href="https://github.com/Mohanappriya0106" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="Mohanappriya | GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/mohanappriya/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:mohanappriyakarunakaran@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=Gmail&logoColor=d16c06" alt="Mohanappriya | Gmail" />
+  </a>
+</p>
 
   
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
